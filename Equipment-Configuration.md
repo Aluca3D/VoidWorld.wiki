@@ -35,15 +35,10 @@ The `equipment` section allows you to give mobs custom gear, such as weapons, ar
   * `mainhand`, `offhand`, `helmet`, `chestplate`, `leggings`, `boots`
 * `material` - Minecraft material (weapon/armor/tool)
 * `damage` - (Optional) Percentage of durability to remove (0–100)
-* `name` - (Optional) Custom display name(supports MiniMessage).
-* `lore` - (Optional) List of lore text(supports MiniMessage).
+* `name` - (Optional) Custom display name(supports [MiniMessage](https://docs.papermc.io/adventure/minimessage/)).
+* `lore` - (Optional) List of lore text(supports [MiniMessage](https://docs.papermc.io/adventure/minimessage/)).
 * `enchants` - (Optional) List of enchantments and their levels.
 * `attributes` - (Optional) List of Attribute modifiers for the item.
-
-Notes
-* MiniMessage Support
-  * name and lore support MiniMessage formatting for colors and text effects.
-  * Example: <gold>Epic Sword will show in gold.
 
 ### Example
 ```Json
