@@ -26,7 +26,6 @@ This file defines what items mobs drop when killed.
 ```
 
 ### Options
-
 * material – The item material the mob drops (Minecraft material name).
 * amount.min / amount.max – Minimum and maximum quantity of the item to drop.
 * chance – Base chance (0–1) for the item to drop.
@@ -40,6 +39,7 @@ This file defines what items mobs drop when killed.
 * tags – Optional list of tags that further filter drops (e.g., "nether-skeleton").
 * damage – Optional, specifies item durability (for tools/weapons).
 
+### Example
 ``` json
 "ENDERMAN": {
   "drops": [
