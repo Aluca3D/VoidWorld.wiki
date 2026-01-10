@@ -43,8 +43,8 @@ This file defines what items mobs drop when killed.
   * `OVERWORLD`, `NETHER`, `THE_END`
 * `tags` – Optional list of tags that further filter drops (e.g., "nether-skeleton").
 * `damage` – Optional, specifies item durability (for tools/weapons).
-* `name`- Optional, name of the item (supports MiniMessage formatting).
-* `lore` – Optional, list of lore lines (supports MiniMessage formatting).
+* `name`- Optional, name of the item (supports [MiniMessage](https://docs.papermc.io/adventure/minimessage/)).
+* `lore` – Optional, list of lore lines (supports [MiniMessage](https://docs.papermc.io/adventure/minimessage/)).
 * `enchants` - Optional, enchantments and levels.
 * `attributes` - Optional, attribute modifiers.
 
