@@ -34,7 +34,7 @@ This file defines how certain mobs can be replaced with variants under specific 
   * `useDimension`/ `inDimension`(optional) – Restrict the replacement to a specific dimension, by default `OVERWORLD`.
     * `OVERWORLD`, `NETHER`, `THE_END`
   * `name` – Optional custom display name for the replacement mob (supports MiniMessage formatting).
-  * `tags` – Optional list of tags for further filtering.
+  * `tags` – Optional list of tags the mob variation spawns with.
   * `equipment` – Optional item configuration for the replacement mob’s gear, more [here](Equipment-Configuration)
   * `attributes` – Optional attribute adjustments (e.g., max health, movement speed).
 * `interval` - Optional spawn interval.
