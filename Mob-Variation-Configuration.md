@@ -24,7 +24,7 @@ This file defines how certain mobs can be replaced with variants under specific 
       "boots": { "material": "ITEM" }
     },
     "attributes": {
-      "generic.maxHealth": 40.0
+      "MAX_HEALTH": 40.0
     }
   }
 ]
