@@ -13,7 +13,8 @@ This file defines how certain mobs can be replaced with variants under specific 
     "standingOn": "BLOCK_MATERIAL",
     "hasEffect": "EFFECT",
     "name": "<display-name>",
-    "tags": ["optional-tag"],
+    "giveTags": ["optional-tag"],
+    "hasTags": ["optional-tag"],
     "equipment": {
       "mainhand": { "material": "ITEM" },
       "offhand": { "material": "ITEM" },
@@ -34,7 +35,8 @@ This file defines how certain mobs can be replaced with variants under specific 
   * `useDimension`/ `inDimension`(optional) – Restrict the replacement to a specific dimension, by default `OVERWORLD`.
     * `OVERWORLD`, `NETHER`, `THE_END`
   * `name` – Optional custom display name for the replacement mob (supports MiniMessage formatting).
-  * `tags` – Optional list of tags the mob variation spawns with.
+  * `giveTags` – Optional list of tags the mob variation spawns with.
+  * `hasTags` – Optional list of tags the mob has to have.
   * `equipment` – Optional item configuration for the replacement mob’s gear, more [here](Equipment-Configuration)
   * `attributes` – Optional attribute adjustments (e.g., max health, movement speed).
 * `interval` - Optional spawn interval.
@@ -56,10 +58,11 @@ This file defines how certain mobs can be replaced with variants under specific 
   },
   {
     "replacement": "BLAZE",
+    "hasTags": [ "nether-skeleton" ],
     "isBurning": true,
     "useDimension": true,
     "inDimension": "NETHER"
   }
 ]
 ```
-This makes Skeletons spawn as Strays every 6-10 spawns in certain dimensions, or as Blazes if burning in the Nether.
+This makes Skeletons spawn as Strays every 6-10 spawns in certain dimensions, or as Blazes if burning in the Nether and it has the tag "nether-skeleton".
