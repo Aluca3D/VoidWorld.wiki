@@ -29,7 +29,7 @@ This file defines how certain mobs can be replaced with variants under specific 
     },
     "passenger": {
       "setBaby": true
-      "passenger": { ... }
+      "passenger": { "..." }
       "equipment": {
         "mainhand": { "material": "ITEM" },
         "offhand": { "material": "ITEM" },
