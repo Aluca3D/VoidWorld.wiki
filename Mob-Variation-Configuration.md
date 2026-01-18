@@ -11,6 +11,7 @@ This file defines how certain mobs can be replaced with variants under specific 
     "isBurning": false,
     "isHitByLightning": false,
     "standingOn": "BLOCK_MATERIAL",
+    "setBaby": true
     "hasEffect": "EFFECT",
     "name": "<display-name>",
     "giveTags": ["optional-tag"],
@@ -25,6 +26,22 @@ This file defines how certain mobs can be replaced with variants under specific 
     },
     "attributes": {
       "MAX_HEALTH": 40.0
+    },
+    "passenger": {
+      "setBaby": true
+      "equipment": {
+        "mainhand": { "material": "ITEM" },
+        "offhand": { "material": "ITEM" },
+        "helmet": { "material": "ITEM" },
+        "chestplate": { "material": "ITEM" },
+        "leggings": { "material": "ITEM" },
+        "boots": { "material": "ITEM" }
+      },
+      "attributes": {
+        "MAX_HEALTH": 40.0
+      },
+      "name": "<display-name>",
+      "giveTags": ["optional-tag"],
     }
   }
 ]
@@ -39,6 +56,8 @@ This file defines how certain mobs can be replaced with variants under specific 
   * `hasTags` – Optional list of tags the mob has to have.
   * `equipment` – Optional item configuration for the replacement mob’s gear, more [here](Equipment-Configuration)
   * `attributes` – Optional attribute adjustments (e.g., max health, movement speed).
+  * `setBaby` - Optional setting the entity (if possible) to a baby.
+  * `passenger` - Optional giving the mob a passenger (used as seen in the [**Structure**](#structure) above)
 * `interval` - Optional spawn interval.
   * `min`,`max`
 * `isBurning` – Only replace if the original mob is on fire.
